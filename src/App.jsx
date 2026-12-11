@@ -203,8 +203,8 @@ const TEAM = [
   {
     name: 'Norman Miyoba',
     role: 'Media / Communications Manager',
-    phone: '260977221162',
-    displayPhone: '+260 977 221 162',
+    phone: '+260772111450',
+    displayPhone: '+260772111450',
     image: 'public/media.jpeg',
   },
 ];
