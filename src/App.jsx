@@ -194,6 +194,10 @@ const TEAM = [
     image: '/ceo.png',
   },
   {
+    name: 'Mr presli Chisanga',
+    role: 'Managing Director',
+  },
+  {
     name: 'Enock Chola',
     role: 'Operations & Sales Manager',
     phone: '260972305638',
